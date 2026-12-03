@@ -8,7 +8,7 @@ repositories {
 }
 
 ext {
-    keycloakVersion = '26.5.7'
+    keycloakVersion = '26.8.2'
     autoServiceVersion = '1.0.1'
     testContainersVersion = '1.18.0'
 }

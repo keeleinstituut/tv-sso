@@ -14,7 +14,7 @@ RUN gradle jar --no-daemon
 RUN curl -fL -o /tmp/amqp-client.jar https://repo1.maven.org/maven2/com/rabbitmq/amqp-client/${AMQP_CLIENT_VERSION}/amqp-client-${AMQP_CLIENT_VERSION}.jar
 
 # Keep in sync with keycloakVersion in keycloak-tv-extensions/build.gradle
-FROM quay.io/keycloak/keycloak:26.5.7
+FROM quay.io/keycloak/keycloak:26.8.2-3
 
 COPY --from=build /home/app/build/libs/*.jar /opt/keycloak/providers/
 COPY --from=build /tmp/amqp-client.jar /opt/keycloak/providers/amqp-client.jar
